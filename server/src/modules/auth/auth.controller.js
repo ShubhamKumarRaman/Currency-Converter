@@ -1,4 +1,3 @@
-const { token } = require('morgan');
 const User = require('../../models/User')
 
 const authService = require('./auth.service')
